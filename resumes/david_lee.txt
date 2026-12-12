@@ -1,0 +1,21 @@
+David Lee
+Product Manager
+david.lee@example.com | San Francisco, CA
+
+SUMMARY
+Product manager with 8 years of experience shipping B2B SaaS products.
+
+SKILLS
+- Roadmapping, Agile, Scrum
+- SQL, Mixpanel, Looker
+- Figma, Jira
+
+EXPERIENCE
+SaaSify - Senior Product Manager (2019-Present)
+  Launched an analytics module that generated $3M in new ARR.
+
+StartupX - Product Analyst (2016-2019)
+  Ran A/B tests that lifted onboarding conversion by 18%.
+
+EDUCATION
+MBA, UC Berkeley Haas

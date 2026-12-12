@@ -1,0 +1,21 @@
+Aisha Khan
+Machine Learning Engineer
+aisha.khan@example.com | Toronto, Canada
+
+SUMMARY
+ML engineer with 3 years of experience deploying NLP models to production.
+
+SKILLS
+- Python, PyTorch, Hugging Face
+- MLflow, Docker, AWS SageMaker
+- SQL, Git
+
+EXPERIENCE
+LingoTech - ML Engineer (2022-Present)
+  Deployed a Python text classification service serving 1M requests per day.
+
+University of Toronto - Research Assistant (2020-2022)
+  Published two papers on low-resource language models.
+
+EDUCATION
+M.Sc. Computer Science, University of Toronto

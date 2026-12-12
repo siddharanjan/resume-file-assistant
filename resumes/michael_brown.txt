@@ -1,0 +1,21 @@
+Michael Brown
+Java Developer
+michael.brown@example.com | Chicago, IL
+
+SUMMARY
+Java developer with 9 years of experience in enterprise banking software.
+
+SKILLS
+- Java, Spring Boot, Hibernate
+- Oracle, MySQL
+- Maven, Git, JUnit
+
+EXPERIENCE
+FirstTrust Bank - Lead Developer (2016-Present)
+  Designed payment processing services handling 50k transactions per hour.
+
+SoftServe - Java Developer (2013-2016)
+  Maintained legacy SOAP services and migrated them to REST.
+
+EDUCATION
+B.S. Computer Engineering, University of Illinois
